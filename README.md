@@ -23,14 +23,39 @@ https://perkos.xyz/logo.png
 
 ## Colors
 
-| Name | HEX | Usage |
-|------|-----|-------|
-| Gradient Start | `#EC1B69` | Primary gradient (pink/magenta) |
-| Gradient End | `#F05B57` | Primary gradient (coral/red) |
-| White | `#FFFFFF` | Text on dark backgrounds |
-| Dark | `#1D1029` | Background, icon backdrop |
+PerkOS uses two palettes from the brand manual. Logo pinks (`#EC1B69`, `#F05B57`) and marca pinks (`#EB1B69`, `#EF5B57`) are intentionally distinct — do not "correct" one to match the other.
 
-See `tokens/colors.json` for programmatic access.
+### Logo Palette (PALETA DE COLORES LOGO)
+
+For the PerkOS mark only.
+
+| Name | HEX |
+|------|-----|
+| Pink (gradient start) | `#EC1B69` |
+| Coral (gradient end) | `#F05B57` |
+| White | `#FFFFFF` |
+| Dark | `#1D1029` |
+
+The logo gradient uses these two colors at 45°.
+
+### Brand Palette (PALETA DE COLORES MARCA)
+
+For merch, publicidad, details, or text.
+
+| Name | HEX |
+|------|-----|
+| White | `#FFFFFF` |
+| Pink | `#EB1B69` |
+| Coral | `#EF5B57` |
+| Orange | `#FD8F50` |
+| Peach | `#FAB46C` |
+| Purple | `#76437B` |
+| Burgundy | `#8E2051` |
+| Plum | `#45193C` |
+| Navy | `#1B1833` |
+| Black | `#0E0716` |
+
+See `tokens/colors.json` for full color data including RGB and CMYK values.
 
 ## Usage Guidelines
 
